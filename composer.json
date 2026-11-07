@@ -71,7 +71,7 @@
 		"wikimedia/zest-css": "^4.1.0"
 	},
 	"require-dev": {
-		"consolidation/robo": "^3@alpha",
+		"consolidation/robo": "^3@alpha || ^5",
 		"fgnass/domino": "^2.1",
 		"mediawiki/mediawiki-codesniffer": "52.0.0",
 		"mediawiki/mediawiki-phan-config": "0.20.0",
