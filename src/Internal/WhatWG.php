@@ -91,14 +91,14 @@ class WhatWG {
 			* DOCUMENT_POSITION_FOLLOWING in some consistent way,
 			* "usually based on pointer comparison". Great.  Domino
 			* just straight up omits it, but that causes us to fail
-			* WPT tests.  Use spl_object_hash() to give us a
+			* WPT tests.  Use spl_object_id() to give us a
 			* "consistent" (but arbitrary) ordering, as the spec
 			* requests.
 			 */
 			// @phan-suppress-next-line PhanTypeMismatchArgumentNullableInternal
-			$a = spl_object_hash( $node1 === null ? $attr1 : $node1 );
+			$a = spl_object_id( $node1 === null ? $attr1 : $node1 );
 			// @phan-suppress-next-line PhanTypeMismatchArgumentNullableInternal
-			$b = spl_object_hash( $node2 === null ? $attr2 : $node2 );
+			$b = spl_object_id( $node2 === null ? $attr2 : $node2 );
 			$arbitrary = ( $a < $b ) ?
 				Node::DOCUMENT_POSITION_PRECEDING :
 				Node::DOCUMENT_POSITION_FOLLOWING;
